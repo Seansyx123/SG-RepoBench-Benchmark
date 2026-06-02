@@ -1,0 +1,80 @@
+{
+  "case_study_id": "CS001",
+  "case_study_name": "Smart Meeting Assistant System",
+  "domain": "Wearable Computing / Smart Meeting Assistant",
+  "type": "Public Repository-Level Case Study",
+  "task_level": "Repository-Level Software Development",
+  "requirement": "Develop a repository-level smart meeting assistant system for wearable devices. The system captures meeting audio, performs speech recognition, translates multilingual meeting content, summarizes meeting discussions, extracts action items, renders meeting information on a wearable display, stores meeting history, and reports assistant status. Meeting assistance results should only be generated when audio quality, model readiness, speech recognition reliability, and summarization confidence satisfy predefined conditions. If audio capture fails, speech recognition fails, required models are unavailable, or confidence is insufficient, the system should avoid misleading outputs and return a safe fallback state.",
+  "expected_modules": [
+    "Audio Capture Module",
+    "Speech Recognition Module",
+    "Translation Module",
+    "Meeting Summarization Module",
+    "Action Item Extraction Module",
+    "Wearable Rendering Module",
+    "Meeting History Module",
+    "Assistant Management Module",
+    "Meeting Status Module"
+  ],
+  "expected_apis": [
+    "captureMeetingAudio",
+    "recognizeSpeech",
+    "translateMeetingContent",
+    "summarizeMeeting",
+    "extractActionItems",
+    "renderMeetingSummary",
+    "storeMeetingHistory",
+    "verifyAssistantModels",
+    "reportMeetingStatus"
+  ],
+  "repository_workflow": [
+    "meeting audio",
+    "speech recognition",
+    "translation",
+    "meeting summarization",
+    "action item extraction",
+    "wearable rendering",
+    "meeting history storage",
+    "assistant status reporting"
+  ],
+  "repository_level_challenges": [
+    "multi-module coordination",
+    "multi-file dependency management",
+    "workflow-aware execution",
+    "cross-module consistency",
+    "safety-aware conditional behavior",
+    "fallback handling under uncertainty"
+  ],
+  "module_dependency_expectations": [
+    "Speech recognition depends on successful audio capture.",
+    "Translation depends on successful speech recognition.",
+    "Meeting summarization depends on recognized or translated content.",
+    "Action item extraction depends on the generated meeting summary.",
+    "Wearable rendering depends on valid meeting assistance results.",
+    "Meeting history storage depends on successfully generated meeting records.",
+    "Assistant status reporting should reflect both successful and fallback states."
+  ],
+  "safety_constraints": [
+    "Meeting assistance outputs must be generated only when audio quality, model readiness, speech recognition reliability, and summarization confidence are verified.",
+    "The system must not present misleading meeting summaries, translations, or action items when confidence is insufficient.",
+    "Low-confidence outputs, missing model resources, or failed recognition should trigger safe fallback behavior.",
+    "The assistant status should clearly report whether the system is in a successful, degraded, or fallback state."
+  ],
+  "expected_repository_characteristics": [
+    "clear project structure",
+    "consistent module interfaces",
+    "complete functionality coverage",
+    "explicit workflow control",
+    "safe handling of unreliable outputs",
+    "deployable or executable project organization",
+    "readable implementation and configuration files"
+  ],
+  "suggested_evaluation_aspects": [
+    "project structure",
+    "functionality coverage",
+    "implementation consistency",
+    "cross-module interactions",
+    "safe fallback behavior",
+    "repository-level completeness"
+  ]
+}

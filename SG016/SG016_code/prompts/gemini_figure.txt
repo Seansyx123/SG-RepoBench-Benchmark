@@ -1,0 +1,14 @@
+Analyze this image and respond in the following format:
+
+1. Describe in detail what is included in the image. Divide into paragraphs for better readability. Keep the description objective and precise.
+2. List related learning or contextual topics connected to this image.
+3. Summarize the main characteristics or key features of this image.
+
+Provide your response in the following JSON format:
+{
+  "description": "Detailed description in multiple paragraphs for better readability",
+  "related_topics": ["Related topic 1", "Related topic 2", ...],
+  "characteristics": "Main characteristics or key features"
+}
+
+Return only the JSON format without any other text.

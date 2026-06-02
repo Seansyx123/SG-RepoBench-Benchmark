@@ -1,0 +1,28 @@
+{
+    "name": "krisseck/php-rag",
+    "require": {
+        "solarium/solarium": "^6.3",
+        "guzzlehttp/guzzle": "^7.8",
+        "vlucas/phpdotenv": "^5.5",
+        "symfony/event-dispatcher": "^6.3",
+        "yethee/tiktoken": "^0.2.0",
+        "elasticsearch/elasticsearch": "^8.10",
+        "openai-php/client": "^0.7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Krisseck\\PhpRag\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kristian Polso",
+            "email": "kristian@polso.info"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}

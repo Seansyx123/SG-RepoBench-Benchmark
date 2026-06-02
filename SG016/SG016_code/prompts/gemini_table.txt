@@ -1,0 +1,19 @@
+Analyze this table image and extract the table data in Markdown format.
+
+Please follow these guidelines:
+1. Extract all text content from the table accurately
+2. Maintain the table structure using Markdown table format
+3. If there are merged cells, represent them appropriately
+4. Include any headers, footers, or captions
+5. Preserve the original language (Japanese, English, Korean, etc.)
+
+Provide your response in the following JSON format:
+{
+  "table_markdown": "Table content in Markdown format",
+  "description": "Brief description of the table content",
+  "headers": ["Header 1", "Header 2", ...],
+  "row_count": number_of_rows,
+  "column_count": number_of_columns
+}
+
+Return only the JSON format without any other text.

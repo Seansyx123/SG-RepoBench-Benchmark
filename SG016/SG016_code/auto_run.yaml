@@ -1,0 +1,21 @@
+# Auto-Run Configuration for OCR System
+# GCS-only architecture - no local output directories
+
+stage1:
+  # Input directory for recursive PDF scanning
+  input_directory: "src/input"
+  # Processing mode
+  mode: "recursive"  # or "direct"
+
+stage2:
+  # Multiple GCS paths for parallel processing
+  gcs_input_paths:
+    - "gs://eju-ocr-results/stage_1/황차트_수학_1+A_문제"
+    - "gs://eju-ocr-results/stage_1/황차트_수학_1+A_해답편"
+    - "gs://eju-ocr-results/stage_1/황차트_수학_2+B_문제"
+    - "gs://eju-ocr-results/stage_1/황차트_수학_2+B_해답편"
+    - "gs://eju-ocr-results/stage_1/황차트_수학3_문제"
+    - "gs://eju-ocr-results/stage_1/황차트_수학3_해답편"
+    
+  # Number of parallel workers
+  parallel_workers: 70

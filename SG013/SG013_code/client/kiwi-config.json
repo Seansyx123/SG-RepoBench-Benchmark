@@ -1,0 +1,24 @@
+{
+  "fileType": "ts",
+  "srcLang": "zh-CN",
+  "distLangs": ["en-US"],
+  "googleApiKey": "",
+  "baiduApiKey": {
+    "appId": "",
+    "appKey": ""
+  },
+  "baiduLangMap": {
+    "en-US": "en"
+  },
+  "translateOptions": {
+    "concurrentLimit": 10,
+    "requestOptions": {}
+  },
+  "defaultTranslateKeyApi": "Pinyin",
+  "importI18N": "import I18N from '@/app/utils/I18N';",
+  "ignoreDir": [],
+  "ignoreFile": [
+    "client/components/LangSwitcher.tsx",
+    "client/app/contexts/GlobalContext.tsx"
+  ]
+}
